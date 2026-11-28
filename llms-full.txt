@@ -83,7 +83,7 @@ English audiobooks and English book pages, with English (US) or English (UK) spe
 iPhone and iPad with iOS or iPadOS 26.2 or later. On iPad the shelf and player sit side by side, the book shows two-page spreads and there are keyboard shortcuts.
 
 ### Can I try PageFinder without owning an audiobook?
-Yes. The app includes The Strange Case of Dr. Jekyll and Mr. Hyde, already prepared. Open it, tap Find my page and photograph the demo page at pagefinder.app/demo.html, or use the sample page built into the app.
+Yes. The app includes The Strange Case of Dr. Jekyll and Mr. Hyde, already prepared. Open it, tap Find my page and tap Use sample page 24 to see it find the spot in the audiobook.
 
 ### Is PageFinder good for dyslexia or learning English?
 Many people find reading along with a narrator helpful, which is often called immersion reading. PageFinder makes it easy to follow the printed words, or the ebook in the app, while the audiobook plays from the same spot.

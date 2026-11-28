@@ -14,7 +14,6 @@
 - [Home](https://pagefinder.app/): what PageFinder does, how it works, features
 - [FAQ](https://pagefinder.app/faq.html): formats, Audible, e-readers, privacy, devices
 - [Guide: switch between a paper book and its audiobook](https://pagefinder.app/guides/switch-between-book-and-audiobook.html): options compared, step by step
-- [Demo page](https://pagefinder.app/demo.html): a printed page to try the built-in Jekyll and Hyde demo
 - [Support](https://pagefinder.app/support.html): supported files, contact
 - [Privacy policy](https://pagefinder.app/privacy.html)
 
