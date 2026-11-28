@@ -3,25 +3,164 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PageFinder</title>
-  <meta name="description" content="PageFinder finds your place between a book and its audiobook on iPhone and iPad.">
+  <title>PageFinder: Sync a Paper Book with Its Audiobook (iPhone and iPad)</title>
+  <meta name="description" content="PageFinder is an iPhone and iPad app that syncs a printed book or e-reader with its audiobook. Take a photo of the page and the audiobook plays from the top of that page. Private, on-device, no account.">
+  <link rel="canonical" href="https://pagefinder.app/">
+  <meta name="theme-color" content="#16120f">
+  <meta name="apple-itunes-app" content="app-id=6835574033">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PageFinder">
+  <meta property="og:title" content="PageFinder: snap a page of your book, the audiobook plays from there">
+  <meta property="og:description" content="Switch between a paper book and its audiobook without losing your place. For iPhone and iPad.">
+  <meta property="og:url" content="https://pagefinder.app/">
+  <meta property="og:image" content="https://pagefinder.app/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://pagefinder.app/#org",
+        "name": "PageFinder",
+        "url": "https://pagefinder.app/",
+        "logo": "https://pagefinder.app/img/icon-512.png",
+        "email": "pagefindersupport@gmail.com",
+        "sameAs": ["https://apps.apple.com/app/id6835574033"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://pagefinder.app/#website",
+        "name": "PageFinder",
+        "url": "https://pagefinder.app/",
+        "publisher": {"@id": "https://pagefinder.app/#org"}
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://pagefinder.app/#app",
+        "name": "PageFinder: Book to Audiobook",
+        "alternateName": "PageFinder",
+        "url": "https://pagefinder.app/",
+        "description": "PageFinder syncs a printed book or e-reader with the same audiobook. Take a photo of the page you are reading and the audiobook starts playing from the top of that page. After listening, it tells you which page to pick up the book again. Transcription and page reading run on the device.",
+        "applicationCategory": "BookApplication",
+        "applicationSubCategory": "Audiobook player",
+        "operatingSystem": "iOS 26.2 or later, iPadOS 26.2 or later",
+        "softwareVersion": "1.2.1",
+        "inLanguage": "en",
+        "image": "https://pagefinder.app/img/icon-512.png",
+        "screenshot": [
+          "https://pagefinder.app/img/1-iphone-snap.jpg",
+          "https://pagefinder.app/img/2-iphone-listen.jpg",
+          "https://pagefinder.app/img/3-iphone-whereami.jpg"
+        ],
+        "downloadUrl": "https://apps.apple.com/app/id6835574033",
+        "installUrl": "https://apps.apple.com/app/id6835574033",
+        "featureList": [
+          "Photograph a book page to jump to that spot in the audiobook",
+          "Where am I? shows the page to continue reading after listening",
+          "Type an e-reader percentage, page or location to find your place",
+          "On-device transcription with Apple speech recognition, nothing uploaded",
+          "Plays .m4b, .m4a and .mp3 audiobooks, folders and .zip files of chapters",
+          "Reads DRM-free EPUB ebooks in step with the audiobook",
+          "Free public-domain audiobooks from LibriVox and ebooks from Project Gutenberg",
+          "Chapters, bookmarks, playback speed and sleep timer",
+          "No account, no ads, no tracking"
+        ],
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+        "publisher": {"@id": "https://pagefinder.app/#org"}
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header>
+  <header class="wide">
     <nav aria-label="Main">
-      <a class="brand" href="index.html">PageFinder</a>
+      <a class="brand" href="./">PageFinder</a>
+      <a href="faq.html">FAQ</a>
+      <a href="guides/switch-between-book-and-audiobook.html">Guide</a>
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
     </nav>
   </header>
-  <main>
-    <h1>Keep your place between the page and the audiobook.</h1>
-    <p class="lead">Photograph a page and PageFinder finds that spot in your audiobook. Listen for a while, and it can tell you where to pick up the book again.</p>
-    <p>Transcription and page reading happen on your iPhone or iPad.</p>
-    <p>No book to hand? <a href="demo.html">Photograph the demo page</a> with the built-in Jekyll and Hyde audiobook.</p>
-    <p><a href="support.html">Get help</a> or read the <a href="privacy.html">privacy policy</a>.</p>
+  <main class="wide">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">For iPhone and iPad</p>
+        <h1>Snap a page of your book. The audiobook plays from there.</h1>
+        <p class="lead">PageFinder keeps your place between a paper book (or e-reader) and the same audiobook. Take a photo of the page you're on and the audiobook starts at the top of that page. When you're done listening, it tells you which page to open the book at.</p>
+        <div class="cta">
+          <a class="button" href="https://apps.apple.com/app/id6835574033">Download on the App Store</a>
+          <a href="demo.html">Try it with the demo page</a>
+        </div>
+        <p class="note">No account, no ads, no tracking. Works with audiobook files you own and free LibriVox audiobooks.</p>
+      </div>
+      <img src="img/1-iphone-snap.jpg" width="600" height="1304" alt="PageFinder on iPhone: a photographed page of Jekyll and Hyde is found at 47:49 in the audiobook, with a Play from top of page button.">
+    </section>
+
+    <div class="summary">
+      <p><strong>In one sentence:</strong> PageFinder is an iOS app that syncs a physical book with its audiobook, like Whispersync for paper books, by reading a photo of the page and finding the same words in the audio.</p>
+    </div>
+
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><strong>Add the audiobook.</strong> Open an .m4b, .m4a or .mp3 file, a folder or .zip of chapter files, or pick a free audiobook from LibriVox inside the app.</li>
+      <li><strong>Let PageFinder prepare it once.</strong> The audiobook is transcribed on your iPhone or iPad with Apple's speech recognition. Nothing is uploaded. If you're in a hurry, type where you are (such as 43% or page 212) and it prepares just that part in moments.</li>
+      <li><strong>Tap Find my page and take a photo.</strong> PageFinder reads the page, finds those words in the audiobook and plays from the top of the page. You can also tap any line to start from that line, choose a photo, or type a sentence.</li>
+      <li><strong>Go back to the book.</strong> Tap Where am I? to see the page number to continue on and the last sentence you heard.</li>
+    </ol>
+
+    <h2>Screenshots</h2>
+    <div class="shots" tabindex="0" aria-label="App screenshots">
+      <img src="img/1-iphone-snap.jpg" width="600" height="1304" loading="lazy" alt="Find my page: a photo of a book page matched in the audiobook.">
+      <img src="img/2-iphone-listen.jpg" width="600" height="1304" loading="lazy" alt="Reading along in the ebook while the audiobook plays, with the current line highlighted.">
+      <img src="img/3-iphone-whereami.jpg" width="600" height="1304" loading="lazy" alt="Where am I? shows the page to continue reading in the book.">
+      <img src="img/4-iphone-explore.jpg" width="600" height="1304" loading="lazy" alt="Explore free audiobooks from LibriVox and ebooks from Project Gutenberg.">
+      <img src="img/5-iphone-private.jpg" width="600" height="1304" loading="lazy" alt="Private by design: no account, no ads, on-device processing.">
+    </div>
+
+    <h2>Who it's for</h2>
+    <div class="cards">
+      <div class="card"><h3>Read at home, listen on the go</h3><p>Read the paperback in the evening, listen in the car or on a walk, and never hunt for your place in either.</p></div>
+      <div class="card"><h3>Immersion reading</h3><p>Follow the printed words while the narrator reads. Helpful for readers with dyslexia, people learning English and kids reading along.</p></div>
+      <div class="card"><h3>E-reader owners</h3><p>Works with a Kobo, Kindle or any screen too: photograph the screen, or type the percentage or location you're at.</p></div>
+      <div class="card"><h3>Book clubs and classics</h3><p>Thousands of free public-domain classics come paired: a LibriVox audiobook plus the Project Gutenberg ebook, ready to read along.</p></div>
+    </div>
+
+    <h2>Features</h2>
+    <ul>
+      <li>Page photo to audiobook position, usually in a fraction of a second once the book is prepared</li>
+      <li>Audiobook position back to a page number, learned from the pages you photograph</li>
+      <li>Find your place by e-reader percentage, page number or location</li>
+      <li>Read EPUB ebooks in the app with the audiobook in step</li>
+      <li>Chapters, bookmarks, playback speed and a sleep timer</li>
+      <li>iPad: shelf and player side by side, two-page spreads and keyboard shortcuts</li>
+      <li>Built-in demo, <em>The Strange Case of Dr. Jekyll and Mr. Hyde</em>, to see it work in seconds</li>
+    </ul>
+
+    <h2>What works and what doesn't</h2>
+    <p><strong>Works:</strong> DRM-free audiobooks, for example from Libro.fm, Downpour, LibriVox and Humble Bundle, in .m4b, .m4a or .mp3. DRM-free .epub ebooks. English audiobooks and pages.</p>
+    <p><strong>Doesn't work:</strong> copy-protected audiobooks from Audible or Apple Books (.aa, .aax, .aaxc, .m4p). Apple and Audible don't let other apps open them. PageFinder needs iOS or iPadOS 26.2 or later.</p>
+
+    <h2>Common questions</h2>
+    <details>
+      <summary>Is there an app that syncs a physical book with an audiobook?</summary>
+      <p>Yes. PageFinder for iPhone and iPad does this. Take a photo of the printed page and it plays the audiobook from that page. Kindle's Whispersync for Voice only syncs Kindle ebooks with Audible, not paper books.</p>
+    </details>
+    <details>
+      <summary>Does it upload my books or photos?</summary>
+      <p>No. Transcription and page reading run on your device. There's no account and no analytics. See the <a href="privacy.html">privacy policy</a>.</p>
+    </details>
+    <details>
+      <summary>Does it work with Audible?</summary>
+      <p>No. Audible and Apple Books titles are copy-protected and can't be opened by other apps. DRM-free audiobooks from stores like Libro.fm and Downpour work.</p>
+    </details>
+    <p><a href="faq.html">All questions and answers</a></p>
   </main>
-  <footer><p>PageFinder for iPhone and iPad</p></footer>
+  <footer class="wide"><p>PageFinder for iPhone and iPad · <a href="faq.html">FAQ</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="mailto:pagefindersupport@gmail.com">pagefindersupport@gmail.com</a></p></footer>
 </body>
 </html>

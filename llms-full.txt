@@ -1,0 +1,92 @@
+# PageFinder: full description
+
+PageFinder is an iPhone and iPad app that keeps your place between a book and its audiobook. It works with paper books, e-readers (Kindle, Kobo or any screen) and EPUB ebooks.
+
+App Store: https://apps.apple.com/app/id6835574033
+Website: https://pagefinder.app/
+Support: pagefindersupport@gmail.com
+
+## How it works
+
+1. Add an audiobook you own: one .m4b, .m4a or .mp3 file, several files, a folder or .zip of chapter files, or a free public-domain audiobook from LibriVox found inside the app.
+2. PageFinder prepares the book once by transcribing it with Apple's speech recognition, on the iPhone or iPad. Nothing is uploaded. To skip the wait, type where you are in your e-reader (43%, page 212 of 849, or a location) and it prepares just that part in moments.
+3. Tap Find my page and take a photo of the page (or choose a photo, or type a sentence). The page is read with Apple's Vision text recognition and matched to the transcript, tolerating misread words. Tap Play from top of page, or tap any line to start there.
+4. After listening, tap Where am I? to see the page number to continue reading (learned from the pages you photographed) and the last sentence you heard.
+
+## Other features
+
+- Read DRM-free EPUB ebooks in the app with the audiobook in step; the line you hear stays highlighted.
+- Free libraries: thousands of public-domain audiobooks from LibriVox and ebooks from Project Gutenberg; free classics come paired, audiobook plus ebook.
+- Chapters, bookmarks, playback speed, sleep timer.
+- iPad: shelf and player side by side, two-page spreads, keyboard shortcuts.
+- Built-in demo: The Strange Case of Dr. Jekyll and Mr. Hyde, already prepared.
+
+## Privacy
+
+No account, no ads, no analytics, no tracking. Audio is transcribed on the device; page photos are read on the device and not saved. Only free-library searches reach LibriVox, the Internet Archive or Project Gutenberg.
+
+## Compared with Whispersync for Voice
+
+Amazon's Whispersync for Voice syncs a Kindle ebook with its Audible audiobook. It does not work with paper books. PageFinder works with a printed book or any e-reader screen and a DRM-free audiobook file.
+
+## Limits
+
+- English only (English US or UK speech recognition).
+- Copy-protected audiobooks from Audible or Apple Books (.aa, .aax, .aaxc, .m4p) can't be opened by any other app, including PageFinder.
+- Requires iOS or iPadOS 26.2 or later.
+
+## Questions and answers
+
+### What does PageFinder do?
+PageFinder is an iPhone and iPad app that keeps your place between a book and its audiobook. Take a photo of the page you're reading and the audiobook plays from the top of that page. After listening, tap Where am I? to see which page to continue on in the book.
+
+### Is there an app that syncs a physical book with an audiobook?
+Yes, PageFinder does this on iPhone and iPad. It reads a photo of the printed page, finds the same words in the audiobook and starts playing there. It works with paper books, e-readers and ebooks.
+
+### How is PageFinder different from Whispersync for Voice?
+Amazon's Whispersync for Voice syncs a Kindle ebook with its Audible audiobook, and only when you own both. PageFinder works with a paper book or any e-reader screen and a DRM-free audiobook file, by matching the words on the page to the words in the audio.
+
+### How does PageFinder find my place in the audiobook?
+The audiobook is transcribed once with Apple's speech recognition, on your device. When you photograph a page, the text is read with Apple's Vision text recognition and matched against the transcript, even when a few words are misread. Page numbers and headers are ignored.
+
+### How do I find my page in the book after listening?
+Tap Where am I? in the player. PageFinder shows the page number to continue on, learned from the pages you've photographed, and the last sentence you heard so you can find the exact line.
+
+### Do I have to wait for the whole audiobook to be transcribed?
+No. Type where you are in your e-reader, such as 43%, page 212 of 849 or a location, and PageFinder prepares just that part of the audiobook in moments. Every page found teaches it more about the book, so later searches get faster.
+
+### Which audiobook formats does PageFinder support?
+One .m4b, .m4a or .mp3 file, several files, a folder of chapter files or a .zip of chapter files. Add them with the + button, share them to PageFinder from another app, or copy them into the PageFinder folder in the Files app.
+
+### Does PageFinder work with Audible or Apple Books audiobooks?
+No. Audible and Apple Books audiobooks are copy-protected (.aa, .aax, .aaxc, .m4p), and no other app can open them. DRM-free audiobooks work, for example from Libro.fm, Downpour, LibriVox or Humble Bundle.
+
+### Where can I get audiobooks that work with PageFinder?
+Any DRM-free audiobook works. Libro.fm and Downpour sell DRM-free audiobooks, and LibriVox has thousands of free public-domain audiobooks you can browse and download right inside PageFinder.
+
+### Does PageFinder work with a Kindle, Kobo or other e-reader?
+Yes. Photograph the e-reader's screen, or type the percentage, page or location it shows. You can also read DRM-free EPUB ebooks inside PageFinder with the audiobook in step.
+
+### Can I read along with the audiobook?
+Yes. Attach a DRM-free EPUB to the audiobook and read it in PageFinder while the line you hear stays highlighted. Free classics come paired: pick a LibriVox audiobook and PageFinder finds the Project Gutenberg ebook too.
+
+### Is PageFinder private?
+Yes. There is no account, no ads, no analytics and no tracking. Audiobooks are transcribed on your device and page photos are read on your device and not saved. Only searches in the free libraries reach LibriVox, the Internet Archive or Project Gutenberg.
+
+### Does PageFinder need an internet connection?
+Not for finding your page. The first time you prepare an audiobook, your device may need to download Apple's English speech model. Browsing and downloading free books needs a connection.
+
+### Which languages does PageFinder support?
+English audiobooks and English book pages, with English (US) or English (UK) speech recognition chosen in Settings.
+
+### Which devices does PageFinder run on?
+iPhone and iPad with iOS or iPadOS 26.2 or later. On iPad the shelf and player sit side by side, the book shows two-page spreads and there are keyboard shortcuts.
+
+### Can I try PageFinder without owning an audiobook?
+Yes. The app includes The Strange Case of Dr. Jekyll and Mr. Hyde, already prepared. Open it, tap Find my page and photograph the demo page at pagefinder.app/demo.html, or use the sample page built into the app.
+
+### Is PageFinder good for dyslexia or learning English?
+Many people find reading along with a narrator helpful, which is often called immersion reading. PageFinder makes it easy to follow the printed words, or the ebook in the app, while the audiobook plays from the same spot.
+
+### Who makes PageFinder and how do I get help?
+PageFinder is made by an independent developer. Email pagefindersupport@gmail.com with your device, iOS version, PageFinder version and what happened.
